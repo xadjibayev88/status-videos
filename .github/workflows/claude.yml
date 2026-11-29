@@ -34,14 +34,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
-      - name: mwapi.dev kaliti (o'z obuna limiti ishlatilmaydi)
-        env: { MWAPI: "${{ secrets.MWAPI_API_KEY }}" }
-        run: |
-          w=$(printf '%s' "$MWAPI" | tr -d '[:space:]')
-          [ -n "$w" ] || { echo "::error::MWAPI_API_KEY secret yo'q"; exit 1; }
-          echo "::add-mask::$w"; { echo "PROXY_KEY=$w"; echo "ANTHROPIC_BASE_URL=https://api.mwapi.dev"; } >> "$GITHUB_ENV"
       - uses: anthropics/claude-code-action@v1
         with:
-          anthropic_api_key: ${{ env.PROXY_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           plugin_marketplaces: https://github.com/DietrichGebert/ponytail.git
           plugins: ponytail@ponytail
