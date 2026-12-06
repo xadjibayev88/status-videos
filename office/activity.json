@@ -1,152 +1,57 @@
 [
  {
-  "agent": "chief-of-staff",
-  "text": "xotiraga yangi qoida yozdi",
-  "when": "12.11 07:44"
+  "agent": "data-analyst",
+  "text": "kanal statistikasini yig'di",
+  "when": "06.12 03:49"
  },
  {
-  "agent": "backend-dev",
-  "text": "xatoni tuzatdi",
-  "when": "12.11 07:43"
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "05.12 18:54"
  },
  {
-  "agent": "community-manager",
-  "text": "@h6yotiy Reels yangilandi",
-  "when": "12.11 07:42"
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "05.12 18:05"
  },
  {
   "agent": "data-analyst",
   "text": "kanal statistikasini yig'di",
-  "when": "12.11 04:01"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "11.11 20:55"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "11.11 18:22"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "11.11 17:36"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "11.11 16:52"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "11.11 13:44"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "11.11 07:45"
+  "when": "05.12 04:30"
  },
  {
   "agent": "backend-dev",
   "text": "xatoni tuzatdi",
-  "when": "11.11 07:41"
+  "when": "04.12 15:24"
+ },
+ {
+  "agent": "engineering-lead",
+  "text": "yangi imkoniyat qo'shdi",
+  "when": "04.12 15:23"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "04.12 10:39"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "04.12 10:14"
  },
  {
   "agent": "data-analyst",
   "text": "kanal statistikasini yig'di",
-  "when": "11.11 02:56"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "11.11 01:58"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "11.11 00:55"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "11.11 00:01"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "10.11 23:21"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "10.11 23:17"
- },
- {
-  "agent": "community-manager",
-  "text": "@h6yotiy Reels yangilandi",
-  "when": "10.11 23:15"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "10.11 22:20"
+  "when": "03.12 23:27"
  },
  {
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
-  "when": "10.11 21:04"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "10.11 20:50"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "10.11 19:47"
+  "when": "03.12 09:29"
  },
  {
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
-  "when": "10.11 19:12"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "10.11 18:51"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "10.11 18:18"
- },
- {
-  "agent": "backend-dev",
-  "text": "xatoni tuzatdi",
-  "when": "10.11 17:57"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "10.11 17:56"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "10.11 17:47"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "10.11 17:44"
- },
- {
-  "agent": "social-media-manager",
-  "text": "Telegram kanaliga post joyladi",
-  "when": "10.11 17:42"
+  "when": "03.12 08:30"
  }
 ]
