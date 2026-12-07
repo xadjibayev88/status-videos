@@ -2,6 +2,26 @@
  {
   "agent": "data-analyst",
   "text": "kanal statistikasini yig'di",
+  "when": "07.12 03:55"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "06.12 19:06"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "06.12 18:00"
+ },
+ {
+  "agent": "frontend-dev",
+  "text": "3D ofisni yangiladi",
+  "when": "06.12 07:50"
+ },
+ {
+  "agent": "data-analyst",
+  "text": "kanal statistikasini yig'di",
   "when": "06.12 03:49"
  },
  {
@@ -38,20 +58,5 @@
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
   "when": "04.12 10:14"
- },
- {
-  "agent": "data-analyst",
-  "text": "kanal statistikasini yig'di",
-  "when": "03.12 23:27"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "03.12 09:29"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "03.12 08:30"
  }
 ]

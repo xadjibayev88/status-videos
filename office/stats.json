@@ -1,17 +1,26 @@
 {
- "fetched_at": "2026-12-05T22:49:49+00:00",
+ "fetched_at": "2026-12-06T22:55:24+00:00",
  "channels": {
   "bilarmidingiz": {
    "subscribers": 7,
-   "views": 5359,
-   "videos": 65,
+   "views": 5391,
+   "videos": 66,
    "recent": [
+    {
+     "id": "rAtz72NoVJE",
+     "title": "Har yili 70 ming km uchadigan qush qaysi? #shorts",
+     "published": "2026-12-06T14:06:41Z",
+     "duration": "PT19S",
+     "views": 9,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "NcIRAzMZMtg",
      "title": "Jirafaning uzun bo'ynida nechta umurtqa bor? #shorts",
      "published": "2026-12-05T13:54:36Z",
      "duration": "PT19S",
-     "views": 2,
+     "views": 4,
      "likes": 0,
      "comments": 0
     },
@@ -20,7 +29,7 @@
      "title": "Tanangiz har soniyada necha qizil qon hujayrasi yaratadi? #shorts",
      "published": "2026-12-04T05:40:18Z",
      "duration": "PT15S",
-     "views": 1,
+     "views": 4,
      "likes": 0,
      "comments": 0
     },
@@ -29,7 +38,7 @@
      "title": "Yog' qatlami yo'q, lekin sovuq okeanda muzlamaydigan hayvon #shorts",
      "published": "2026-12-03T04:29:37Z",
      "duration": "PT16S",
-     "views": 23,
+     "views": 29,
      "likes": 0,
      "comments": 0
     },
@@ -47,7 +56,7 @@
      "title": "Bitta asalari umri davomida qancha asal yig'adi? #shorts",
      "published": "2026-11-30T16:19:53Z",
      "duration": "PT19S",
-     "views": 27,
+     "views": 33,
      "likes": 0,
      "comments": 0
     },
@@ -56,7 +65,7 @@
      "title": "Tuxumdonida 300 million tuxum topilgan baliq qaysi? #shorts",
      "published": "2026-11-29T13:53:13Z",
      "duration": "PT19S",
-     "views": 25,
+     "views": 27,
      "likes": 0,
      "comments": 0
     },
@@ -65,8 +74,8 @@
      "title": "Dunyodagi eng chuqur ko'lning tubi qayerda? #shorts",
      "published": "2026-11-28T13:44:12Z",
      "duration": "PT19S",
-     "views": 37,
-     "likes": 1,
+     "views": 40,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -74,7 +83,7 @@
      "title": "Tanga ustiga bemalol sig'adigan umurtqali hayvon qaysi? #shorts",
      "published": "2026-11-27T14:28:35Z",
      "duration": "PT19S",
-     "views": 49,
+     "views": 52,
      "likes": 0,
      "comments": 0
     },
@@ -272,7 +281,7 @@
      "title": "Orol dengizi dunyodagi 4-katta ko'l bo'lgan #shorts",
      "published": "2026-11-05T18:30:01Z",
      "duration": "PT14S",
-     "views": 43,
+     "views": 46,
      "likes": 1,
      "comments": 0
     },
@@ -446,29 +455,29 @@
      "views": 14,
      "likes": 2,
      "comments": 0
-    },
-    {
-     "id": "tXfJRFnUI2c",
-     "title": "Qizil qalampirda 127 mg C vitamini – sog'liq uchun ajoyib! #shorts",
-     "published": "2026-10-28T14:15:17Z",
-     "duration": "PT26S",
-     "views": 18,
-     "likes": 2,
-     "comments": 0
     }
    ]
   },
   "apex_wealths": {
    "subscribers": 13,
-   "views": 13630,
-   "videos": 73,
+   "views": 13642,
+   "videos": 74,
    "recent": [
+    {
+     "id": "hrVVV9U0ZCs",
+     "title": "Muzokarada g'olib bo'lishning bitta siri #shorts",
+     "published": "2026-12-06T12:46:58Z",
+     "duration": "PT35S",
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    },
     {
      "id": "LqbzeNc3dUs",
      "title": "Sony birinchi qurilmadan keyin qanday qaytdi #shorts",
      "published": "2026-12-05T12:49:05Z",
      "duration": "PT50S",
-     "views": 2,
+     "views": 3,
      "likes": 0,
      "comments": 0
     },
@@ -522,7 +531,7 @@
      "title": "Oltmish ikki yoshda boshlagan tadbirkor #shorts",
      "published": "2026-11-27T17:45:03Z",
      "duration": "PT23S",
-     "views": 18,
+     "views": 19,
      "likes": 1,
      "comments": 0
     },
@@ -531,7 +540,7 @@
      "title": "Telefonni yashirish: diqqatni qaytarish usuli #shorts",
      "published": "2026-11-27T13:22:03Z",
      "duration": "PT24S",
-     "views": 22,
+     "views": 23,
      "likes": 0,
      "comments": 0
     },
@@ -657,7 +666,7 @@
      "title": "Kuniga 1 foiz: 365 kunda 37 baravar o'sish #shorts",
      "published": "2026-11-20T12:25:03Z",
      "duration": "PT23S",
-     "views": 10,
+     "views": 11,
      "likes": 0,
      "comments": 0
     },
@@ -819,7 +828,7 @@
      "title": "1 million dollarga ham olinmagan sayt... #shorts",
      "published": "2026-11-11T11:51:39Z",
      "duration": "PT24S",
-     "views": 3116,
+     "views": 3117,
      "likes": 10,
      "comments": 0
     },
@@ -891,7 +900,7 @@
      "title": "Fleming 1928 yilda penitsillinni bitta idishda payqagan #shorts",
      "published": "2026-11-08T14:52:10Z",
      "duration": "PT26S",
-     "views": 28,
+     "views": 29,
      "likes": 1,
      "comments": 0
     },
@@ -902,15 +911,6 @@
      "duration": "PT21S",
      "views": 2,
      "likes": 1,
-     "comments": 0
-    },
-    {
-     "id": "JRoXRFp9B3Y",
-     "title": "Coca-Cola 1886 yilda kuniga o'rtacha 9 stakan sotilgan #shorts",
-     "published": "2026-11-08T11:02:01Z",
-     "duration": "PT24S",
-     "views": 18,
-     "likes": 2,
      "comments": 0
     }
    ]
