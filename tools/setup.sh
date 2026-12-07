@@ -5,6 +5,13 @@ cd "$(dirname "$0")/.."
 command -v ffmpeg >/dev/null || { echo "Install ffmpeg first (macOS: brew install ffmpeg)"; exit 1; }
 command -v npx >/dev/null || { echo "Install Node.js 18+ first (it runs the shared-brain memory server)"; exit 1; }
 python3 -m pip install --quiet numpy pillow
+# GigaAM: main speech-to-text (Uzbek, Russian, English, Kazakh, Kyrgyz); its model downloads on first use
+python3 -m pip install --quiet -U setuptools wheel || true
+if python3 -m pip install --quiet "git+https://github.com/salute-developers/GigaAM.git@323ca6982c2238f9a7dd728e769dce09e1bcb908"; then
+  echo "speech-to-text: GigaAM"
+else
+  echo "GigaAM did not install, falling back to Whisper"
+fi
 if python3 -m pip install --quiet faster-whisper; then
   echo "speech-to-text: faster-whisper (downloads its model on first use)"
 else

@@ -2,8 +2,8 @@
 
 usage: python3 tools/captions.py <in.mp4> <out.mp4> [--srt captions.srt] [--color #FFFFFF] [--words 3] [--y 0.70] [--replace "wrong=right" ...]
 
-Speech-to-text runs locally: faster-whisper if it is installed (word timestamps), otherwise sherpa-onnx Whisper
-(model folder in $WHISPER_ONNX_DIR or tools/models/sherpa-onnx-whisper-tiny.en, see tools/setup.sh).
+Speech-to-text runs locally: GigaAM first (best for Uzbek; --lang uz|ru|en|kk|ky, default uz), then faster-whisper,
+then sherpa-onnx Whisper (model folder in $WHISPER_ONNX_DIR or tools/models/sherpa-onnx-whisper-tiny.en, see tools/setup.sh).
 """
 import argparse, os, re, subprocess, sys
 import numpy as np
@@ -18,6 +18,7 @@ ap.add_argument("--color", default="#FFFFFF", help="highlight color of the word 
 ap.add_argument("--words", type=int, default=3, help="words per caption")
 ap.add_argument("--y", type=float, default=0.70, help="vertical position (0 top .. 1 bottom)")
 ap.add_argument("--size", type=int, default=92)
+ap.add_argument("--lang", default=None, help="GigaAM language: uz (default), ru, en, kk, ky")
 ap.add_argument("--replace", action="append", default=[], help='fix a misheard word, e.g. --replace "Post=Posts" (repeatable)')
 a = ap.parse_args()
 SR = 16000
@@ -43,10 +44,14 @@ def words_phrases(path):
 
 
 try:
-    import faster_whisper  # noqa: F401
-    words, engine = words_faster_whisper(a.src), "faster-whisper"
+    import gigaam_asr
+    words, engine = gigaam_asr.words(a.src, a.lang), "GigaAM"
 except ImportError:
-    words, engine = words_phrases(a.src), "sherpa-onnx whisper"
+    try:
+        import faster_whisper  # noqa: F401
+        words, engine = words_faster_whisper(a.src), "faster-whisper"
+    except ImportError:
+        words, engine = words_phrases(a.src), "sherpa-onnx whisper"
 fixes = dict(r.split("=", 1) for r in a.replace if "=" in r)
 words = [(fixes.get(re.sub(r"[.,!?]+$", "", w), None) and fixes[re.sub(r"[.,!?]+$", "", w)] + w[len(re.sub(r"[.,!?]+$", "", w)):] or w, s0, e0) for w, s0, e0 in words]
 
