@@ -1,0 +1,1 @@
+ApexTrader. Kripto signallar endi bitta ilovada. Har bir signalda kirish, stop va maqsadlar aniq ko'rinadi. Narx jonli grafikda harakatlanadi. Narx siz belgilagan joyga yetsa, bot darhol xabar beradi. Kalkulyator xavfni oldindan hisoblaydi. Natijalar ochiq: foydalisi ham, zararlisi ham. Telegramda ApexTrader botini oching.
