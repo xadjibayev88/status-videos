@@ -2,10 +2,13 @@
   "name": "remotion-cartoon",
   "private": true,
   "type": "module",
-  "scripts": { "render": "remotion render src/index.ts" },
+  "scripts": {
+    "render": "remotion render src/index.ts"
+  },
   "dependencies": {
     "@react-three/fiber": "9.8.2",
     "@react-three/postprocessing": "3.2.2",
+    "@react-three/rapier": "2.2.0",
     "@remotion/cli": "4.0.539",
     "@remotion/three": "4.0.539",
     "postprocessing": "6.39.5",
@@ -14,5 +17,9 @@
     "remotion": "4.0.539",
     "three": "0.186.0"
   },
-  "devDependencies": { "@types/react": "19.1.17", "@types/three": "0.186.0", "typescript": "5.9.3" }
+  "devDependencies": {
+    "@types/react": "19.1.17",
+    "@types/three": "0.186.0",
+    "typescript": "5.9.3"
+  }
 }

@@ -18,3 +18,4 @@ office/events.jsonl
 .claude/proven-config.json
 .claude/.proven-config-version
 tools/external/*/
+tools/.manim/
