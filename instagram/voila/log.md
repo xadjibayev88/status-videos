@@ -4,3 +4,4 @@
 |---|---|---|---|---|
 | 2026-12-03 | 20261203-voila-talaffuz | #7 Wrong Way, Right Way + kalit so'z BONJOUR | «Bu uchta so'zni deyarli hamma noto'g'ri o'qiydi» | ref-19 |
 | 2026-12-07 | 20261207-voila-merci | #16 Verbatim Question + quiz (A/B/C, izohda javob) · TextOnPath | «Fransuz sizga merci desa, nima deb javob berasiz?» | ref-22 |
+| 2026-12-11 | 20261211-voila-au-revoir | #16 Verbatim Question + quiz (A/B/C, izohda javob) · TextOnPath | «Fransuzcha au revoir nima degani?» | ref-22 (qayta) |
