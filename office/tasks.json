@@ -64,8 +64,8 @@
  "queue": [
   {
    "agent": "script-writer",
-   "text": "Bilarmidingiz navbati: 6 ta ssenariy (maqsad 6+)",
-   "ok": true
+   "text": "Bilarmidingiz navbati: 4 ta ssenariy (maqsad 6+)",
+   "ok": false
   },
   {
    "agent": "script-writer",

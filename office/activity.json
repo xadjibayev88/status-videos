@@ -1,62 +1,32 @@
 [
  {
-  "agent": "data-analyst",
-  "text": "kanal statistikasini yig'di",
-  "when": "07.12 03:55"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "06.12 19:06"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "06.12 18:00"
- },
- {
-  "agent": "frontend-dev",
-  "text": "3D ofisni yangiladi",
-  "when": "06.12 07:50"
+  "agent": "engineering-lead",
+  "text": "yangi imkoniyat qo'shdi",
+  "when": "08.12 16:18"
  },
  {
   "agent": "data-analyst",
   "text": "kanal statistikasini yig'di",
-  "when": "06.12 03:49"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "05.12 18:54"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "05.12 18:05"
- },
- {
-  "agent": "data-analyst",
-  "text": "kanal statistikasini yig'di",
-  "when": "05.12 04:30"
- },
- {
-  "agent": "backend-dev",
-  "text": "xatoni tuzatdi",
-  "when": "04.12 15:24"
+  "when": "08.12 10:24"
  },
  {
   "agent": "engineering-lead",
   "text": "yangi imkoniyat qo'shdi",
-  "when": "04.12 15:23"
+  "when": "07.12 23:37"
  },
  {
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
-  "when": "04.12 10:39"
+  "when": "07.12 21:26"
  },
  {
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
-  "when": "04.12 10:14"
+  "when": "07.12 19:32"
+ },
+ {
+  "agent": "community-manager",
+  "text": "@h6yotiy Reels yangilandi",
+  "when": "07.12 16:09"
  }
 ]
