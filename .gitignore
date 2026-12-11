@@ -17,3 +17,5 @@ office/events.jsonl
 .swarm/
 .claude/proven-config.json
 .claude/.proven-config-version
+.playwright-mcp/
+tools/remotion-cartoon/node_modules/
