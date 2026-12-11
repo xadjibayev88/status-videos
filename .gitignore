@@ -19,3 +19,5 @@ office/events.jsonl
 .claude/.proven-config-version
 .playwright-mcp/
 tools/remotion-cartoon/node_modules/
+tools/.rembg/
+tools/motion-libs/node_modules/
