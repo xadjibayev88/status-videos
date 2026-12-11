@@ -27,3 +27,5 @@ echo "Ready. Put raw clips in inbox/, start Claude Code here with: claude"
 echo "then type: /edit-clips"
 # Motion kutubxonalari (2026-12-11): GSAP, anime.js, Lottie, Motion Canvas, Excalidraw, Three.js
 (cd tools/motion-libs && npm install --silent --no-audit --no-fund)
+# REA — Reverse Engineer Anything (2026-12-11): CLI + skill (boshqa ilovadan kerakli qismni o'rganish uchun)
+npm install -g --silent rea-agents@7.0.0 && mkdir -p ~/.claude/skills && cp -r "$(npm root -g)/rea-agents/skills/reverse-engineer-anything" ~/.claude/skills/
