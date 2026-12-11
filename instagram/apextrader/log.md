@@ -5,3 +5,4 @@
 | 2026-12-03 | 20261203-apextrader-tp-uch | #2 Negative Command | «Hammasini birinchi TP'da yopasizmi? To'xtating» | ref-23 |
 | 2026-12-07 | 20261207-apextrader-bir-foiz | Savol hook + risk boshqaruvi (1% qoidasi) · TextOnPath | «Bitta savdoda depozitingizning qancha qismini tavakkal qilasiz?» | ref-23 (qayta) |
 | 2026-12-11 | 20261211-apextrader-stop-surma | Savol hook + #1 xato (stopni surish) · TextOnPath | «Narx stop-lossga yaqinlashdi. Stopni surasizmi?» | ref-23 (qayta) |
+| 2026-12-12 | 20261212-apextrader-jurnal | Savol hook + yechim (savdo jurnali, 4 qator) · TextOnPath | «Nega treyderlar bir xil xatoni qayta-qayta qiladi?» | ref-23 (qayta) |
