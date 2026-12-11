@@ -29,3 +29,14 @@ echo "then type: /edit-clips"
 (cd tools/motion-libs && npm install --silent --no-audit --no-fund)
 # REA — Reverse Engineer Anything (2026-12-11): CLI + skill (boshqa ilovadan kerakli qismni o'rganish uchun)
 npm install -g --silent rea-agents@7.0.0 && mkdir -p ~/.claude/skills && cp -r "$(npm root -g)/rea-agents/skills/reverse-engineer-anything" ~/.claude/skills/
+
+# Dizayn skill'lari (egasi 2026-12-11): Emil Kowalski, Anthropic frontend-design, App Store screenshots, gstack.
+# Foydalanuvchi darajasida (~/.claude/skills) o'rnatiladi; gstack telemetriyasi o'chiq.
+SK=$HOME/.claude/skills; mkdir -p "$SK"; T=$(mktemp -d)
+git clone -q --depth 1 https://github.com/emilkowalski/skills "$T/emil" && for d in "$T"/emil/skills/*/; do [ -e "$SK/$(basename "$d")" ] || cp -r "$d" "$SK/"; done
+git clone -q --depth 1 https://github.com/anthropics/skills "$T/anth" && [ -e "$SK/frontend-design" ] || cp -r "$T/anth/skills/frontend-design" "$SK/"
+git clone -q --depth 1 https://github.com/ParthJadhav/app-store-screenshots "$T/aps" && [ -e "$SK/app-store-screenshots" ] || cp -r "$T/aps/skills/app-store-screenshots" "$SK/"
+mkdir -p "$HOME/.gstack" && printf 'telemetry: off\n' > "$HOME/.gstack/config.yaml"
+[ -d "$SK/gstack" ] || git clone -q --single-branch --depth 1 https://github.com/garrytan/gstack.git "$SK/gstack"
+(cd "$SK/gstack" && GSTACK_TELEMETRY_OFF=1 ./setup --yes --no-plan-tune-hooks >/dev/null 2>&1) || echo "gstack setup: tekshiring"
+rm -rf "$T"
