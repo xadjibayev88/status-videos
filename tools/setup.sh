@@ -27,6 +27,3 @@ echo "Ready. Put raw clips in inbox/, start Claude Code here with: claude"
 echo "then type: /edit-clips"
 # Motion kutubxonalari (2026-12-11): GSAP, anime.js, Lottie, Motion Canvas, Excalidraw, Three.js
 (cd tools/motion-libs && npm install --silent --no-audit --no-fund)
-# rembg (fon olib tashlash): o'z muhitida; birinchi ishlatishda ~1 GB model yuklanadi
-python3 -m venv tools/.rembg && tools/.rembg/bin/pip install --quiet "rembg[cpu,cli]==2.0.91" \
-  && echo "rembg: tools/.rembg/bin/rembg i kirish.png chiqish.png" || echo "rembg o'rnatilmadi"

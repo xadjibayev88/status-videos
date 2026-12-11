@@ -8,6 +8,6 @@
 | HyperFrames, Remotion | skill sifatida bor |
 | Manim, Three.js, React Three Rapier | `tools/setup.sh` / `tools/remotion-cartoon` |
 | GSAP, anime.js, Lottie, Motion Canvas, Excalidraw | `tools/motion-libs` (npm) |
-| rembg | `tools/.rembg` (setup.sh), sinovdan o'tdi |
+| rembg | olib tashlandi (egasi 2026-12-11: kerak emas) |
 | Real-ESRGAN | o'rnatilmadi: PyTorch (bir necha GB) yoki Vulkan GPU kerak, bulutli kompyuterda yo'q |
 | Blender MCP | egasining kompyuterida Blender + addon + Remote Control kerak |
