@@ -6,3 +6,4 @@
 | 2026-12-07 | 20261207-voila-merci | #16 Verbatim Question + quiz (A/B/C, izohda javob) · TextOnPath | «Fransuz sizga merci desa, nima deb javob berasiz?» | ref-22 |
 | 2026-12-11 | 20261211-voila-au-revoir | #16 Verbatim Question + quiz (A/B/C, izohda javob) · TextOnPath | «Fransuzcha au revoir nima degani?» | ref-22 (qayta) |
 | 2026-12-12 | 20261212-voila-silvuple | #16 Verbatim Question + quiz (A/B/C, izohda javob) · TextOnPath | «Fransuzcha iltimos qanday bo'ladi?» | ref-22 (qayta) |
+| 2026-12-13 | 20261213-voila-bilmayman | #16 Verbatim Question + quiz (A/B/C, izohda javob) · TextOnPath | «Fransuzcha bilmayman qanday bo'ladi?» | ref-22 (qayta) |
