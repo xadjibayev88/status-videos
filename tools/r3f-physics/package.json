@@ -1,0 +1,12 @@
+{
+  "name": "r3f-physics",
+  "private": true,
+  "description": "3D fizika sahnalari (egasi 2026-12-12): React Three Fiber + Rapier — tushayotgan tangalar, to'qnashuvlar, sakrayotgan harflar. Remotion yoki HyperFrames bilan ishlatiladi.",
+  "dependencies": {
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "three": "0.187.0",
+    "@react-three/fiber": "9.8.2",
+    "@react-three/rapier": "2.2.0"
+  }
+}

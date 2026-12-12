@@ -45,3 +45,12 @@ git clone -q --depth 1 https://github.com/heydamir/unslop "$T/unslop" && { [ -e 
 git clone -q --depth 1 https://github.com/anthropics/claude-plugins-official "$T/cpo" && { [ -e "$SK/claude-automation-recommender" ] || cp -r "$T/cpo/plugins/claude-code-setup/skills/claude-automation-recommender" "$SK/"; }
 command -v agent-reach >/dev/null || { uv tool install https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip >/dev/null 2>&1 && "$HOME/.local/bin/agent-reach" setup >/dev/null 2>&1; } || echo "agent-reach: tekshiring"
 rm -rf "$T"
+# Egasi 2026-12-12: video vositalari — Manim (grafik/formula animatsiyalari), librosa (tools/beats.py: musiqa zarbiga
+# moslash), React Three Fiber + Rapier (tools/r3f-physics: 3D fizika sahnalari), Video ShotCraft (ilova promo-videolari,
+# Apache-2.0) va pixelfx (piksel effektlar, MIT) skill'lari.
+python3 -m pip install --quiet manim librosa || echo "manim/librosa: tekshiring (manim uchun libcairo/pango kerak)"
+(cd tools/r3f-physics && npm install --silent --no-audit --no-fund) || echo "r3f-physics: tekshiring"
+T=$(mktemp -d); SK=$HOME/.claude/skills; mkdir -p "$SK"
+git clone -q --depth 1 https://github.com/Vincentwei1021/video-shotcraft "$T/vs" && { [ -e "$SK/video-shotcraft" ] || { mkdir -p "$SK/video-shotcraft" && (cd "$T/vs" && tar --exclude=./demos --exclude=./gallery --exclude=./videos --exclude=./.git -cf - .) | tar -xf - -C "$SK/video-shotcraft"; }; }
+git clone -q --depth 1 https://github.com/patch-gg/pixelfx "$T/px" && { [ -e "$SK/pixelfx" ] || cp -r "$T/px/skills/pixelfx" "$SK/"; }
+rm -rf "$T"
