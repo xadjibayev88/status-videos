@@ -39,4 +39,9 @@ git clone -q --depth 1 https://github.com/ParthJadhav/app-store-screenshots "$T/
 mkdir -p "$HOME/.gstack" && printf 'telemetry: off\n' > "$HOME/.gstack/config.yaml"
 [ -d "$SK/gstack" ] || git clone -q --single-branch --depth 1 https://github.com/garrytan/gstack.git "$SK/gstack"
 (cd "$SK/gstack" && GSTACK_TELEMETRY_OFF=1 ./setup --yes --no-plan-tune-hooks >/dev/null 2>&1) || echo "gstack setup: tekshiring"
+# Egasi 2026-12-12: Unslop (UI'dagi «AI qilgan» belgilarni tozalaydi), Anthropic claude-code-setup
+# (loyihaga mos hook/skill/MCP tavsiyalari), Agent Reach (YouTube, Reddit, X va boshqalarni o'qish, faqat o'qish).
+git clone -q --depth 1 https://github.com/heydamir/unslop "$T/unslop" && { [ -e "$SK/unslop" ] || cp -r "$T/unslop/skills/unslop" "$SK/"; }
+git clone -q --depth 1 https://github.com/anthropics/claude-plugins-official "$T/cpo" && { [ -e "$SK/claude-automation-recommender" ] || cp -r "$T/cpo/plugins/claude-code-setup/skills/claude-automation-recommender" "$SK/"; }
+command -v agent-reach >/dev/null || { uv tool install https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.1/agent-reach.zip >/dev/null 2>&1 && "$HOME/.local/bin/agent-reach" setup >/dev/null 2>&1; } || echo "agent-reach: tekshiring"
 rm -rf "$T"
