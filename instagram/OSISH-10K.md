@@ -1,0 +1,32 @@
+# 10 ming obunachi rejasi — Safar AI va ApexTrader (2026-12-17 dan, 30 kun)
+
+Egasi yuborgan reel (Jayant, "Claude 30 kunda 20 054 obunachi") usuli bizning ofisga moslandi.
+Egasi tanlovi: ikkala akkaunt, joylash avtomatik (egasidan tasdiq so'ralmaydi).
+
+## Kunlik sikl (har kuni Toshkent 10:17, rejalashtirilgan vazifa)
+1. **Outlier qidirish.** Har akkaunt mavzusida (Safar: chet tili, chet elda ish/hayot, Germaniya/Koreya/Yaponiya/Polsha ishi;
+   ApexTrader: trading psixologiyasi, risk, Forex ta'limi) so'nggi 7–14 kunda o'z akkauntining o'rtachasidan ≥5x ko'p
+   ko'rilgan reellarni top (`ig-viral`, `last30days`; bitta reelni `yt-dlp` bilan ko'rish mumkin).
+   O'rtacha emas, outlier. Formulasini ol (hook turi, tuzilma, davomiylik), matni va rasmi ko'chirilmaydi.
+   Topilganlar: `instagram/<app>/outliers.md` (sana, havola, ko'rish/obunachi nisbati, formula).
+2. **Ssenariy.** Har akkauntga kuniga 2 ta reel (30 kunda ~120 ta). 3 hook + hookscore, 20–30 s,
+   hook 1 soniyada ekranda. Akkaunt ovozi: `instagram/<app>/voice.md`.
+3. **Video.** huashu-motion (`om`), ovozsiz: musiqa + matn (ElevenLabs krediti tugagan; kredit bo'lsa Akmal).
+   Safar — har videoda bir nechta til (DE/EN/RU/JA/PL/FR), namuna: `safar-ai/videos/rahmat-6-til`.
+   ApexTrader — Aurora, yangi APEX logo, xavf ogohlantirishi; namuna: `apex-signal-bot/video/tiklanish`.
+   QA: MOTION.md, flat opening yo'q, 1 s+ to'xtash yo'q (oxirgi kartadan tashqari).
+4. **Joylash (avtomatik).** inbox-agent `media` + `office/ready/<id>.json`.
+   Vaqtlar (UTC): Safar 13:00 va 15:00; ApexTrader 14:00 va 16:00 (Instagram + Telegram).
+5. **Haftalik tahlil (dushanba).** Qaysi hook/format ishladi (`ig-audit`) → keyingi hafta shu formatlar ko'proq.
+   Obunachilar soni `progress.md` ga.
+
+## Halol cheklovlar
+- 10 000 obunachi kafolat emas: bu natija algoritm va auditoriyaga bog'liq. Biz tezlik va sifatni beramiz.
+- Instagram tokenlari (IG_TOKEN_SAFAR, IG_TOKEN_APEXTRADER) yaroqli bo'lmasa, videolar navbatda kutadi.
+- Bot, obunachi sotib olish, ommaviy follow/unfollow, spam izohlar — YO'Q (akkaunt bloklanadi).
+- ApexTrader: daromad va'dasi, «risksiz», win-rate da'vosi yo'q.
+
+## Progress
+| Sana | Safar obunachi | ApexTrader obunachi | Izoh |
+|---|---|---|---|
+| 2026-12-17 | ? | ? | boshlandi (tokenlar kutilmoqda) |
