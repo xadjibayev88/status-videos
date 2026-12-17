@@ -9,7 +9,7 @@ Egasi tanlovi: Safar AI + ApexTrader, keyin «GoTopic uchun ham qil» (2026-12-1
    ko'rilgan reellarni top (`ig-viral`, `last30days`; bitta reelni `yt-dlp` bilan ko'rish mumkin).
    O'rtacha emas, outlier. Formulasini ol (hook turi, tuzilma, davomiylik), matni va rasmi ko'chirilmaydi.
    Topilganlar: `instagram/<app>/outliers.md` (sana, havola, ko'rish/obunachi nisbati, formula).
-2. **Ssenariy.** Har akkauntga kuniga 2 ta reel (30 kunda ~120 ta). 3 hook + hookscore, 20–30 s,
+2. **Ssenariy — 8 blokli formula (`instagram/FORMULA-8.md`, egasi 2026-12-17).** Har akkauntga kuniga 2 ta reel (30 kunda ~120 ta). 3 hook + hookscore, 30–40 s (8 blok),
    hook 1 soniyada ekranda. Akkaunt ovozi: `instagram/<app>/voice.md`.
 3. **Video.** huashu-motion (`om`), ovozsiz: musiqa + matn (ElevenLabs krediti tugagan; kredit bo'lsa Akmal).
    Safar — har videoda bir nechta til (DE/EN/RU/JA/PL/FR), namuna: `safar-ai/videos/rahmat-6-til`.
