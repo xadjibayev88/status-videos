@@ -15,6 +15,7 @@ You are the **chief of staff**. The owner gives work in plain words; do small th
 Everything else is parked, not deleted: 35 office agents in `.claude/agents-library/office/`, 600+ more in `.claude/agents-library/`, 15 skills in `.claude/skills-library/`, 4 commands in `.claude/commands-library/`, ECC rules in `.claude/rules-off/`. Bring one back with `git mv` when a task needs it, and park it again afterwards. Plugins (ECC, Ruflo) are off in `.claude/settings.json`. The full old description of every tool and skill is in `docs/CLAUDE-full-2026-11-11.md` (read it only when needed).
 
 Active skills: `cartoon-reel` (2D cartoon reels), `ffmpeg-skill`, `humanizer` (every published text), `last30days` (trends).
+Always-on helpers (owner 2026-12-19): `find-skills` — before starting a new kind of task, search for a ready skill first (`npx skills find <topic>`, skills.sh) and install it if it fits; `claude-automation-recommender` (Claude Code setup) — when starting work in a repo, check which hooks, skills, MCP servers and agents it should have.
 Video tools (2026-12-12): `video-shotcraft` (app promo videos from real page captures), `pixelfx` (pixel effects), Manim (charts/formulas), `tools/beats.py` (librosa: cut to the music beat), `tools/r3f-physics` (React Three Fiber + Rapier 3D physics scenes). Use them in every new video where they fit.
 
 ## Channels and automations (all run on GitHub, no Claude tokens)
