@@ -7,3 +7,5 @@
 | 2026-12-11 | 20261211-gotopic-xayrlashuv | #17 Head To Head (가세요 / 계세요) + izohda javob · TextOnPath | «Koreyscha xayrlashuvda ikki xil gap bor» | ref-21 (qayta) |
 | 2026-12-12 | 20261212-gotopic-rahmat | #17 Head To Head (감사합니다 / 고마워요) + izohda javob · TextOnPath | «Koreyschada rahmat ikki xil aytiladi» | ref-21 (qayta) |
 | 2026-12-13 | 20261213-gotopic-mazali | #17 Head To Head (맛있어요 / 맛없어요) + izohda javob · TextOnPath | «Koreyschada ovqat haqida eng kerakli ikki so'z» | ref-21 (qayta) |
+| 2026-12-21 | 20261221-gotopic-soat-330 (17:00Z) | FORMULA-8 · savol-hook (hookscore: «Soat 3:30 ni qanday aytasiz?» 8/10 tanlandi; «Koreyschada raqam ikki xil» 6; «Koreyada vaqtni so'rasa…» 5) | «Koreyaga ishga borasizmi? Soat 3:30 ni qanday aytasiz?» | outliers.md |
+| 2026-12-22 | 20261222-gotopic-dangsin (10:00Z) | FORMULA-8 · taqiq-hook (hookscore: «Hech kimga «당신» demang» 9/10 tanlandi; «Koreyslar «siz» demaydi» 7; «당신 — qo'pol so'z» 6) | «Koreyada ishlayapsizmi? Hech kimga «당신» demang» | outliers.md |
