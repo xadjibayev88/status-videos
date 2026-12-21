@@ -32,3 +32,4 @@ Egasi tanlovi: Safar AI + ApexTrader, keyin «GoTopic uchun ham qil» (2026-12-1
 | Sana | Safar | ApexTrader | Go Topic | Izoh |
 |---|---|---|---|---|
 | 2026-12-17 | ? | ? | ? | boshlandi (Safar/Apex tokenlari kutilmoqda) |
+| 2026-12-21 | ? | ? | ? | 8 blokli reellar: Safar 2, Apex 2 (navbatda). IG_TOKEN_SAFAR bo'sh, IG_TOKEN_APEXTRADER yaroqsiz (2026-12-21 02:38Z jurnali) — IG'ga joylash to'xtab turibdi; bu rejaning 18–20-dekabr reellari qilinmagan |

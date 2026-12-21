@@ -10,3 +10,5 @@
 
 - 2026-12-17 · yelka-tuzogi · hook «20x yelkada narx atigi 5% tushsa… −100%» · 14:00Z IG+TG · QA ✓ (1.4 s to'xtash tuzatildi)
 - 2026-12-17 · tp-50-30-20 · hook «Foydani bir joyda olmang — 50·30·20» · 16:00Z IG+TG · QA ✓
+- 2026-12-21 · stop-yarim · hooklar: «Stop nega aynan 2.5%?» 8 ✓ / «20x da 1% = 20%» 7.5 / «Marjaning yarmi — qoidami?» 7 · FORMULA-8 · 40 s · 16:00Z IG+TG (14:00Z da boshqa avtomatning «chat» reeli bor)
+- 2026-12-21 · qasos · hooklar: «To'xtang. Bitta zarar oltitaga aylanadi» 8.5 ✓ / «Zarardan keyin darhol savdo?» 8 / «Qasos savdosi nima?» 6 · FORMULA-8 · 40 s · 18:00Z IG+TG

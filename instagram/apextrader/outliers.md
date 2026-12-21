@@ -3,3 +3,8 @@
 ## 2026-12-17
 - Formula: «$1000 → $0: yelka darsi» — katta raqam + teskari natija hook'i, keyin oddiy hisob. Manba: TradingView «Turning $1,000 Into $10K (and Sometimes $0): The Leverage Lesson». Reels uchun aniq outlier ma'lumoti topilmadi (qidiruv faqat ta'lim sahifalarini berdi).
 - Ishlatildi: «20x da −5% = marja yo'q», «Foydani 50·30·20 bo'lib oling».
+
+## 2026-12-21
+- Formula: «qasos savdosi» (revenge trading) POV + amaliy risk darsi — trading psixologiyasida o'sayotgan mavzu (virlo.ai trading-psychology agenti, avtomatik tahlil, aniq raqamsiz). Kuchli misol: 1R → 2R → 3R = 6R zarar zanjiri (velotrade.com/blog/revenge-trading g'oyasi, matn ko'chirilmadi).
+- Formula: «nega aynan shu raqam» — bitta raqamni oddiy hisob bilan tushuntirish (stop 2.5% = 20x da marjaning yarmi).
+- Aniq ko'rish/obunachi nisbati topilmadi (Instagram ochiq statistikasi yo'q).
