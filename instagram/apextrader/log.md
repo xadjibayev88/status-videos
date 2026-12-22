@@ -13,3 +13,5 @@
 - 2026-12-21 · stop-yarim · hooklar: «Stop nega aynan 2.5%?» 8 ✓ / «20x da 1% = 20%» 7.5 / «Marjaning yarmi — qoidami?» 7 · FORMULA-8 · 40 s · 16:00Z IG+TG (14:00Z da boshqa avtomatning «chat» reeli bor)
 - 2026-12-21 · qasos · hooklar: «To'xtang. Bitta zarar oltitaga aylanadi» 8.5 ✓ / «Zarardan keyin darhol savdo?» 8 / «Qasos savdosi nima?» 6 · FORMULA-8 · 40 s · 18:00Z IG+TG
 - 2026-12-22 · spred · hooklar: «Bu spred. Uni bilmasangiz — to'laysiz» 8.5 ✓ / «Savdo ochildi — darrov minusmi?» 8 / «Spred nima?» 6 · FORMULA-8 · musiqa+matn · risk ogohlantirishi · 40 s · 14:00Z IG+TG
+- 2026-12-22 · kech-kirish · hooklar: «Narx uchib ketdi. Quvib kirasizmi?» 8.5 ✓ / «1.5% kechikish = marjaning 79%i» 8 / «FOMO nima?» 5 · FORMULA-8 · 36.5 s · 14:00Z IG+TG
+- 2026-12-22 · komissiya-20x · hooklar: «0.05% → 20x → 2%» 8.5 ✓ / «10 ta savdo marjaning 20%ini yeydi» 8 / «Komissiya nima?» 5 · FORMULA-8 · 36.5 s · 16:00Z IG+TG

@@ -34,3 +34,4 @@ Egasi tanlovi: Safar AI + ApexTrader, keyin «GoTopic uchun ham qil» (2026-12-1
 | 2026-12-17 | ? | ? | ? | boshlandi (Safar/Apex tokenlari kutilmoqda) |
 | 2026-12-21 | ? | ? | ? | 8 blokli reellar: Safar 2, Apex 2 (navbatda). IG_TOKEN_SAFAR bo'sh, IG_TOKEN_APEXTRADER yaroqsiz (2026-12-21 02:38Z jurnali) — IG'ga joylash to'xtab turibdi; bu rejaning 18–20-dekabr reellari qilinmagan |
 | 2026-12-21 (haftalik) | ? | ? | ? | Go Topic 14–20-dekabr: 9 ta reel IG'ga joylandi (lift-4, yil-12-soz, qizil-ruchka, ism-harfi, kun-kpop, oppa-hyeong, sarang-promo, gotopic-1, pasport); ko'rish/obunachi raqamlari bu sessiyaga ochiq emas. Bugun FORMULA-8 bo'yicha 2 ta: soat-330 (12-21 17:00Z), dangsin (12-22 10:00Z) |
+| 2026-12-22 | ? | ? | ? | Safar 2, Apex 2 (navbatda). IG_TOKEN_SAFAR yo'q, IG_TOKEN_APEXTRADER yaroqsiz (04:10Z jurnali): tokenlarni Meta bekor qilgan. INBOX_BOT_TOKEN ham Unauthorized: Telegram ham kutmoqda |

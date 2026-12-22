@@ -8,3 +8,7 @@
 - Formula: «qasos savdosi» (revenge trading) POV + amaliy risk darsi — trading psixologiyasida o'sayotgan mavzu (virlo.ai trading-psychology agenti, avtomatik tahlil, aniq raqamsiz). Kuchli misol: 1R → 2R → 3R = 6R zarar zanjiri (velotrade.com/blog/revenge-trading g'oyasi, matn ko'chirilmadi).
 - Formula: «nega aynan shu raqam» — bitta raqamni oddiy hisob bilan tushuntirish (stop 2.5% = 20x da marjaning yarmi).
 - Aniq ko'rish/obunachi nisbati topilmadi (Instagram ochiq statistikasi yo'q).
+
+## 2026-12-22
+- Formula: FOMO va «katta zarardan keyin» mavzulari (britannica money, schwab.com trading psychology) → bitta raqamni jonli hisob bilan ko'rsatish.
+- Aniq ≥5x outlier topilmadi: ochiq qidiruv Reels raqamlarini bermaydi. Ishlatildi: «kech kirish 100 → 101.5», «komissiya 20x da 2%» (Binance taker 0.05%, binance.com/support/faq/360033544231).
