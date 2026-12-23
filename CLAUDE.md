@@ -22,7 +22,7 @@ Video tools (2026-12-12): `video-shotcraft` (app promo videos from real page cap
 - **Bilarmidingiz** (YouTube facts): story JSON in `shorts-agent/queue/`.
 - **apex_wealths** (YouTube + Instagram, history lessons): `shorts-agent/queue_apex/`; cartoon reels via `cartoon/boards` + `cartoon.yml`.
 - **@h6yotiy** (Instagram quotes): `status-agent/matnlar.json`.
-- **@Apex_Trader_Uz / @apextrader_uz** (trading): `Apex_Agent_Gemini` — news (`main.yml`), signal/result/promo Reels (`signals.yml`), Forex school (`school.yml`).
+- **@Apexory_AI / @apextrader_uz** (trading): `Apex_Agent_Gemini` — news (`main.yml`), signal/result/promo Reels (`signals.yml`), Forex school (`school.yml`).
 - **apex-signal-bot** (owner's phone, Termux): signal dry-run bot + channel copier with ad filter.
 
 ## The shared brain
