@@ -13,3 +13,9 @@
 ## 2026-12-22
 - Formula: qisqa, to'g'ridan-to'g'ri so'z mashqlari va tanish vaziyat (virlo.ai «viral language learning» hisoboti, 2026-oktabr) → «soxta do'stlar» kartasi aylanib ma'no almashadi.
 - Aniq ≥5x outlier (ko'rish/obunachi) topilmadi: ochiq qidiruv Reels raqamlarini bermaydi. Ishlatildi: «Gift ≠ sovg'a», «80 = 4 × 20».
+
+## 2026-12-23
+- Formula: bayram arafasi va «buni hozir qilmang» hook'i (dekabrda bayram montajlari va yil yakuni ko'p tarqalyapti: blog.mean.ceo, socialbee.com sharhlari) → yangi yil tabrigi yarim tungacha va keyin.
+- Formula: bir xil ibora, ikki xil javob (italki.com «half three / halb drei» savollari) → «yarim uch».
+- Til o'rganish bo'yicha aniq ≥5x outlier topilmadi (2 ta qidiruv, ochiq raqam yo'q).
+- Fakt manbalari: iamexpat.de (Guten Rutsch faqat yarim tungacha), cotoacademy.com (yoi otoshi o / akemashite), dictionaryblog.cambridge.org va babbel.com (half three, wpół do).

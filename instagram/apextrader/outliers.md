@@ -12,3 +12,7 @@
 ## 2026-12-22
 - Formula: FOMO va «katta zarardan keyin» mavzulari (britannica money, schwab.com trading psychology) → bitta raqamni jonli hisob bilan ko'rsatish.
 - Aniq ≥5x outlier topilmadi: ochiq qidiruv Reels raqamlarini bermaydi. Ishlatildi: «kech kirish 100 → 101.5», «komissiya 20x da 2%» (Binance taker 0.05%, binance.com/support/faq/360033544231).
+
+## 2026-12-23
+- Formula: ziddiyatli kuzatuv («narx joyida, marja kamaydi») → bitta sababni hisob bilan ochish; «5 ta emas, 1 ta» teskari javobi.
+- Aniq ≥5x outlier topilmadi (ochiq raqam yo'q). Fakt manbasi: binance.com/en/support/faq/360033525031 (00:00/08:00/16:00 UTC, musbatda long to'laydi, odatiy asos 0.01%, ba'zi juftliklarda 4 soat).

@@ -15,3 +15,5 @@
 - 2026-12-22 · spred · hooklar: «Bu spred. Uni bilmasangiz — to'laysiz» 8.5 ✓ / «Savdo ochildi — darrov minusmi?» 8 / «Spred nima?» 6 · FORMULA-8 · musiqa+matn · risk ogohlantirishi · 40 s · 14:00Z IG+TG
 - 2026-12-22 · kech-kirish · hooklar: «Narx uchib ketdi. Quvib kirasizmi?» 8.5 ✓ / «1.5% kechikish = marjaning 79%i» 8 / «FOMO nima?» 5 · FORMULA-8 · 36.5 s · 14:00Z IG+TG
 - 2026-12-22 · komissiya-20x · hooklar: «0.05% → 20x → 2%» 8.5 ✓ / «10 ta savdo marjaning 20%ini yeydi» 8 / «Komissiya nima?» 5 · FORMULA-8 · 36.5 s · 16:00Z IG+TG
+- 2026-12-23 · funding-20x · hooklar: «Narx joyida. Marja kamaydi» 9 ✓ / «Kuniga 3 marta pul ketadi» 7.5 / «Funding nima?» 5 · FORMULA-8 · 36.5 s · 14:00Z IG+TG
+- 2026-12-23 · besh-long · hooklar: «5 ta long — 5 ta savdomi? Yo'q, 1 ta» 9 ✓ / «Bitta sabab, 5 ta stop» 8 / «Korrelyatsiya nima?» 5 · FORMULA-8 · 36.5 s · 16:00Z IG+TG

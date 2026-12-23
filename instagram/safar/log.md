@@ -7,3 +7,5 @@
 - 2026-12-21 · sekinroq · hooklar: «Shuni ayting: «Sekinroq, iltimos»» 8.5 ✓ / «Ishda tez gapirishsa-chi?» 7.5 / «Tushunmadingizmi? Jim turmang» 7 · DE/EN/JA/RU/PL/FR · FORMULA-8 · musiqa+matn · 40 s · 19:00Z IG
 - 2026-12-22 · soxta-dostlar · hooklar: «Gift — sovg'ami? Yo'q, zahar» 9 ✓ / «6 ta so'z sizni chalg'itadi» 7.5 / «O'xshash so'z, boshqa ma'no» 7 · DE/EN/PL/RU/JA/FR · FORMULA-8 · 37 s · 13:00Z IG
 - 2026-12-22 · narx-sonlar · hooklar: «80 = 4 × 20» 9 ✓ / «Kassada narxni eshitdingiz…» 7.5 / «21 ni teskari ayting» 7 · FR/DE/JA · FORMULA-8 · 37 s · 15:00Z IG
+- 2026-12-23 · yangi-yil · hooklar: «Bu tabrikni bugun aytmang» 9 ✓ / «00:00 da tabrik almashadi» 8 / «Yangi yil 6 tilda» 6 · DE/RU/JA (izohda FR/PL/EN) · FORMULA-8 · 37 s · 13:00Z IG
+- 2026-12-23 · yarim-uch · hooklar: «halb drei — 3:30? Yo'q, 2:30» 9 ✓ / «Uchrashuvga 60 daqiqa kechikdingiz» 8 / «Soatni qanday aytamiz?» 5 · DE/EN/RU/PL/JA/FR · FORMULA-8 · 37 s · 15:00Z IG
