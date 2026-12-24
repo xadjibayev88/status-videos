@@ -19,3 +19,9 @@
 - Formula: bir xil ibora, ikki xil javob (italki.com «half three / halb drei» savollari) → «yarim uch».
 - Til o'rganish bo'yicha aniq ≥5x outlier topilmadi (2 ta qidiruv, ochiq raqam yo'q).
 - Fakt manbalari: iamexpat.de (Guten Rutsch faqat yarim tungacha), cotoacademy.com (yoi otoshi o / akemashite), dictionaryblog.cambridge.org va babbel.com (half three, wpół do).
+
+## 2026-12-24
+- Formula: tanish vaziyatdagi kulgili xato (virlo.ai: til qiynalishi haqidagi hayotiy hazil kuchli naqsh; ypulse.com 2026-10-07: poliglot kontent alohida janr) → «PULL — pulmi?».
+- Formula: bitta yozuv, ikki xil ma'no → «03/04».
+- Aniq ≥5x outlier topilmadi (ochiq raqam yo'q).
+- Fakt manbalari: Wikipedia «Date format by country», worldpopulationreview.com (AQSh oy/kun, Yevropa kun/oy, Yaponiya yil/oy/kun). Eshik yozuvlari — umumiy qo'llanadigan yozuvlar, alohida manba bilan tasdiqlanmadi.

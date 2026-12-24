@@ -9,3 +9,5 @@
 - 2026-12-22 · narx-sonlar · hooklar: «80 = 4 × 20» 9 ✓ / «Kassada narxni eshitdingiz…» 7.5 / «21 ni teskari ayting» 7 · FR/DE/JA · FORMULA-8 · 37 s · 15:00Z IG
 - 2026-12-23 · yangi-yil · hooklar: «Bu tabrikni bugun aytmang» 9 ✓ / «00:00 da tabrik almashadi» 8 / «Yangi yil 6 tilda» 6 · DE/RU/JA (izohda FR/PL/EN) · FORMULA-8 · 37 s · 13:00Z IG
 - 2026-12-23 · yarim-uch · hooklar: «halb drei — 3:30? Yo'q, 2:30» 9 ✓ / «Uchrashuvga 60 daqiqa kechikdingiz» 8 / «Soatni qanday aytamiz?» 5 · DE/EN/RU/PL/JA/FR · FORMULA-8 · 37 s · 15:00Z IG
+- 2026-12-24 · eshik-yozuvi · hooklar: «PULL — pulmi? Yo'q, torting» 9 ✓ / «Itardingiz. Ochilmadi» 8 / «Eshikda nima yozilgan?» 6 · EN/DE/FR/PL/RU/JA · FORMULA-8 · «Tonggi osmon» ranglari, yangi logo · 37 s · 13:00Z IG
+- 2026-12-24 · sana-03-04 · hooklar: «03/04 — qaysi kun?» 9 ✓ / «Bitta sana, 30 kun farq» 8 / «Sanani qanday yozamiz?» 5 · EN/DE/FR/PL/RU/JA · FORMULA-8 · 37 s · 15:00Z IG

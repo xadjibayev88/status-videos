@@ -16,3 +16,9 @@
 ## 2026-12-23
 - Formula: ziddiyatli kuzatuv («narx joyida, marja kamaydi») → bitta sababni hisob bilan ochish; «5 ta emas, 1 ta» teskari javobi.
 - Aniq ≥5x outlier topilmadi (ochiq raqam yo'q). Fakt manbasi: binance.com/en/support/faq/360033525031 (00:00/08:00/16:00 UTC, musbatda long to'laydi, odatiy asos 0.01%, ba'zi juftliklarda 4 soat).
+
+## 2026-12-24
+- Formula: kichik kirim → katta yo'qotish ziddiyati («20$ tikdingiz. 200$ ketdi»); mudrex va ibtimes sharhlari Cross rejimini yangi boshlovchilar tuzog'i deb ataydi.
+- Formula: «birja aldadimi?» shubhasini bitta sabab bilan ochish (sirpanish).
+- Aniq ≥5x outlier topilmadi (ochiq raqam yo'q). Fakt manbalari: Binance FAQ 139d0102b17c4727bc42191a9e84abeb (stop-market bozor narxida bajariladi), CoinMarketCap Academy va OKX yordam sahifasi (cross / isolated).
+- Brend: ilova nomi endi Apexory (@Apexory_bot, kanal @Apexory_AI). Yangi reellarda shu nom va logo ishlatiladi.
