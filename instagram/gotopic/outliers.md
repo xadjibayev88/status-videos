@@ -20,3 +20,10 @@ Qidiruv bugun ham Go Topic mavzusida reel ko'rish sonini bermadi, shuning uchun 
 
 - 수고하세요 va ishdan ketish: boshliqqa 먼저 가겠습니다 / 내일 뵙겠습니다 (Milliy koreys tili instituti tavsiyasi, Seoul Shinmun 2022-12-12: https://m.seoul.co.kr/news/2022/12/12/20221212500105). 수고하세요 ni kattalarga aytmaslik — odob qoidasi (elon.io va boshqa ikkilamchi manbalar); hayotda ba'zilar aytadi, bu izohda yozilgan.
 - Ikki yangi yil: Sollal 2027 = 7-fevral (KASI, https://astro.kasi.re.kr/kor/life/post/calendarData?year=2027). 떡국 va yosh udumi (동국세시기 1849; v.daum.net/v/FyWxkDJ6Rq). 새해 복 많이 받으세요 ikkala bayramda, do'stga 받아 (wikitree, sgsg.hankyung).
+
+## 2026-12-24
+
+Qidiruv bugun ham oxirgi 7–14 kundagi reel ko'rish sonini bermadi, shuning uchun «≥5x outlier» deb yoza olmaymiz. fluxnote.io qo'llanmasi (o'z taxmini, o'lchov emas) «so'zma-so'z ma'no ≠ asl ma'no» turini kuchli deydi. Mavzular mavsum va shu formula bo'yicha tanlandi:
+
+- 빨간 날 / 연휴 / 내일 쉬어요?: 2026-yil 25-dekabr juma, 25–27-dekabr 3 kunlik 연휴, o'rniga beriladigan dam olish kuni yo'q. Manbalar: https://www.wikitree.co.kr/articles/1180197, https://dallyeok.com/holiday/xmas/2026/.
+- 서비스 (bepul), 미팅 (guruh bo'lib tanishuv), 커닝 (imtihonda ko'chirish). Manbalar: Wikipedia «Konglish», koreanclass101.com/lesson/service-free-stuff, seoulstart.com/guides/konglish-decoded. 미팅 ish joyida «majlis» ma'nosida ham ishlatiladi, bu izohda yozilgan.
