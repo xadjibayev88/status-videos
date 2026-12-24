@@ -1,62 +1,77 @@
 [
  {
-  "agent": "community-manager",
-  "text": "@h6yotiy Reels yangilandi",
-  "when": "14.12 07:42"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "14.12 00:48"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "14.12 00:01"
+  "agent": "backend-dev",
+  "text": "xatoni tuzatdi",
+  "when": "24.12 07:44"
  },
  {
   "agent": "data-analyst",
   "text": "kanal statistikasini yig'di",
-  "when": "13.12 11:36"
+  "when": "24.12 02:32"
  },
  {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "13.12 01:13"
- },
- {
-  "agent": "social-publishing-publisher",
-  "text": "YouTube/Instagram'ga video joyladi",
-  "when": "13.12 00:32"
- },
- {
-  "agent": "engineering-lead",
-  "text": "yangi imkoniyat qo'shdi",
-  "when": "12.12 14:44"
- },
- {
-  "agent": "data-analyst",
-  "text": "kanal statistikasini yig'di",
-  "when": "12.12 13:25"
+  "agent": "chief-of-staff",
+  "text": "xotiraga yangi qoida yozdi",
+  "when": "23.12 23:29"
  },
  {
   "agent": "backend-dev",
   "text": "xatoni tuzatdi",
-  "when": "12.12 07:42"
+  "when": "23.12 23:23"
+ },
+ {
+  "agent": "backend-dev",
+  "text": "xatoni tuzatdi",
+  "when": "23.12 23:23"
+ },
+ {
+  "agent": "chief-of-staff",
+  "text": "xotiraga yangi qoida yozdi",
+  "when": "23.12 23:00"
  },
  {
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
-  "when": "12.12 02:37"
+  "when": "23.12 16:55"
  },
  {
   "agent": "social-publishing-publisher",
   "text": "YouTube/Instagram'ga video joyladi",
-  "when": "12.12 01:24"
+  "when": "23.12 16:11"
  },
  {
   "agent": "data-analyst",
   "text": "kanal statistikasini yig'di",
-  "when": "11.12 13:12"
+  "when": "23.12 02:40"
+ },
+ {
+  "agent": "community-manager",
+  "text": "@h6yotiy avtomatini yangiladi",
+  "when": "22.12 21:22"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "22.12 17:17"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "22.12 16:02"
+ },
+ {
+  "agent": "data-analyst",
+  "text": "kanal statistikasini yig'di",
+  "when": "22.12 04:14"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "21.12 17:31"
+ },
+ {
+  "agent": "social-publishing-publisher",
+  "text": "YouTube/Instagram'ga video joyladi",
+  "when": "21.12 16:22"
  }
 ]

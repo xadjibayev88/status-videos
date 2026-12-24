@@ -93,13 +93,13 @@ def write_activity():
     rules = [  # (repo, subject prefix or word, agent, Uzbek text)
         ("shorts-agent", "history:", "social-publishing-publisher", "YouTube/Instagram'ga video joyladi"),
         ("Apex_Agent_Gemini", "update history", "social-media-manager", "Telegram kanaliga post joyladi"),
-        ("status-agent", None, "community-manager", "@h6yotiy Reels yangilandi"),
         ("shorts-agent", "stats:", "data-analyst", "kanal statistikasini yig'di"),
         ("status-videos", "brain", "chief-of-staff", "xotiraga yangi qoida yozdi"),
         ("status-videos", "office", "frontend-dev", "3D ofisni yangiladi"),
         (None, "fix", "backend-dev", "xatoni tuzatdi"),
         (None, "feat", "engineering-lead", "yangi imkoniyat qo'shdi"),
         (None, "docs", "project-manager", "qo'llanma yozdi"),
+        ("status-agent", None, "community-manager", "@h6yotiy avtomatini yangiladi"),
     ]
     out = []
     for repo in ["shorts-agent", "Apex_Agent_Gemini", "status-agent", "status-videos"]:
