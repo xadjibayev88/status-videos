@@ -19,3 +19,5 @@
 - 2026-12-23 · besh-long · hooklar: «5 ta long — 5 ta savdomi? Yo'q, 1 ta» 9 ✓ / «Bitta sabab, 5 ta stop» 8 / «Korrelyatsiya nima?» 5 · FORMULA-8 · 36.5 s · 16:00Z IG+TG
 - 2026-12-24 · cross-isolated · hooklar: «20$ tikdingiz. 200$ ketdi» 9 ✓ / «Bitta tugma — 10× zarar farqi» 8 / «Cross nima?» 5 · FORMULA-8 · Apexory nomi va logosi · 36.5 s · 14:00Z IG+TG
 - 2026-12-24 · sirpanish · hooklar: «Stop 97.5 edi. 97.1 da yopildi» 9 ✓ / «Stop ishladi, zarar baribir ko'p» 8 / «Sirpanish nima?» 5 · FORMULA-8 · 36.5 s · 16:00Z IG+TG
+- 2026-12-25 · mark-price · hooklar: «Narx tegmadi. Likvid bo'ldi» 9 ✓ / «Birjada narx ikkita» 8 / «Mark price nima?» 5 · FORMULA-8 · 36.5 s · 14:00Z IG+TG
+- 2026-12-25 · ortachalash · hooklar: «10$ zarar edi. 60$ ketdi» 9 ✓ / «Yana olaman — eng qimmat gap» 7.5 / «O'rtachalash nima?» 5 · FORMULA-8 · yangi musiqa (forward-drive) · 36.5 s · 16:00Z IG+TG

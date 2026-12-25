@@ -25,3 +25,9 @@
 - Formula: bitta yozuv, ikki xil ma'no → «03/04».
 - Aniq ≥5x outlier topilmadi (ochiq raqam yo'q).
 - Fakt manbalari: Wikipedia «Date format by country», worldpopulationreview.com (AQSh oy/kun, Yevropa kun/oy, Yaponiya yil/oy/kun). Eshik yozuvlari — umumiy qo'llanadigan yozuvlar, alohida manba bilan tasdiqlanmadi.
+
+## 2026-12-25
+- Formula: tanish joyda kutilmagan natija («tugmani bosdingiz — ko'cha yo'q»), keyin sababini bitta tenglama bilan ochish (1 = 2).
+- Formula: «yolg'on tanish so'z» («Nom» ismga o'xshaydi, aslida familiya) — amaliy, saqlab qo'yishga arziydigan jadval bilan tugaydi.
+- Aniq ≥5x outlier topilmadi: ochiq qidiruv va YouTube qidiruvi mavzuga mos reel va kanal medianasini bermadi.
+- Fakt manbalari: Wikipedia «Storey» (0 dan: Britaniya, Germaniya, Fransiya, Polsha; 1 dan: AQSh, Yaponiya, Rossiya; Polshada 1990-yildan keyingi liftlarda parter = 0, Fransiyada RDC), Polsha (Kielce) va Shveytsariya (EDA) davlat anketalari (Nazwisko = Surname = Nom, Imię = Forename = Prénom; Name = familiya, Vorname = ism). Yaponcha 姓 / 名 — umumiy lug'at bilimi, alohida manba bilan tasdiqlanmadi.

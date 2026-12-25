@@ -22,3 +22,8 @@
 - Formula: «birja aldadimi?» shubhasini bitta sabab bilan ochish (sirpanish).
 - Aniq ≥5x outlier topilmadi (ochiq raqam yo'q). Fakt manbalari: Binance FAQ 139d0102b17c4727bc42191a9e84abeb (stop-market bozor narxida bajariladi), CoinMarketCap Academy va OKX yordam sahifasi (cross / isolated).
 - Brend: ilova nomi endi Apexory (@Apexory_bot, kanal @Apexory_AI). Yangi reellarda shu nom va logo ishlatiladi.
+
+## 2026-12-25
+- Formula: «birja aldadimi?» shubhasi (grafik tegmadi, pozitsiya yopildi) → yashirin ikkinchi narxni grafikda ko'rsatish.
+- Formula: kichik zarar → katta zarar («10$ edi, 60$ ketdi»). YouTube qidiruvida shu mavzuda eng ko'p ko'rilgani: Financial Wisdom «Averaging Down vs Cutting Your Losses?» (221 627 ko'rish), «averaging down» bo'yicha boshqalari 1–8 ming; kanal medianasi va sana tekshirilmadi, shuning uchun ≥5x deb aytilmaydi.
+- Fakt manbalari: Binance FAQ 360033525071 (Mark price: indeks, funding, order kitobi) va 360033525271 (likvidatsiya va ochiq foyda/zarar Mark bo'yicha), kraken.com/learn/last-price-mark-price-futures (stop triggerini tanlash, Last va Mark kamchiliklari). O'rtachalash raqamlari — o'z hisobimiz: 100 / 97.5 / 95, 20$ × 20x → o'rtacha 97.46, isolated marja 60$ taxminan 92.6 da tugaydi.
