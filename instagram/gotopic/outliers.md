@@ -27,3 +27,10 @@ Qidiruv bugun ham oxirgi 7–14 kundagi reel ko'rish sonini bermadi, shuning uch
 
 - 빨간 날 / 연휴 / 내일 쉬어요?: 2026-yil 25-dekabr juma, 25–27-dekabr 3 kunlik 연휴, o'rniga beriladigan dam olish kuni yo'q. Manbalar: https://www.wikitree.co.kr/articles/1180197, https://dallyeok.com/holiday/xmas/2026/.
 - 서비스 (bepul), 미팅 (guruh bo'lib tanishuv), 커닝 (imtihonda ko'chirish). Manbalar: Wikipedia «Konglish», koreanclass101.com/lesson/service-free-stuff, seoulstart.com/guides/konglish-decoded. 미팅 ish joyida «majlis» ma'nosida ham ishlatiladi, bu izohda yozilgan.
+
+## 2026-12-25
+
+Qidiruv bugun ham oxirgi 7–14 kundagi reel ko'rish sonini bermadi, shuning uchun «≥5x outlier» deb yoza olmaymiz. Mavzular ish joyi (belgi rasmi + taqiq-hook) va K-drama («so'zma-so'z ma'no ≠ asl ma'no») formulasi bo'yicha tanlandi:
+
+- 위험 (xavf, sariq uchburchak — ogohlantirish), 출입금지 (kirish taqiqlanadi, qizil doira — taqiq), 안전모 착용 (himoya kaskasini kiying, ko'k doira — majburiy). Manbalar: https://www.itwiki.kr (안전보건표지), https://www.yeonsu.go.kr/safety/safe/culture/day_mark.asp. EPS-TOPIK darsligida borligi tekshirilmadi, shuning uchun aytilmadi.
+- 파이팅 (olg'a, omad), 힘내세요 / 힘내 (bardam bo'ling), 아자아자 (birga hayqiriq). Manbalar: Wikipedia «Paiting» (OED 2021-yilda «fighting» so'zini shu ma'noda qo'shgan), blogs.transparent.com «Cheer up in Korean», hangyo.com (lug'atda «파이팅» shakli). Hayotda 화이팅 ham keng ishlatiladi, bu izohda yozilgan.
