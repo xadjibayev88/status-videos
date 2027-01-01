@@ -54,3 +54,9 @@ T=$(mktemp -d); SK=$HOME/.claude/skills; mkdir -p "$SK"
 git clone -q --depth 1 https://github.com/Vincentwei1021/video-shotcraft "$T/vs" && { [ -e "$SK/video-shotcraft" ] || { mkdir -p "$SK/video-shotcraft" && (cd "$T/vs" && tar --exclude=./demos --exclude=./gallery --exclude=./videos --exclude=./.git -cf - .) | tar -xf - -C "$SK/video-shotcraft"; }; }
 git clone -q --depth 1 https://github.com/patch-gg/pixelfx "$T/px" && { [ -e "$SK/pixelfx" ] || cp -r "$T/px/skills/pixelfx" "$SK/"; }
 rm -rf "$T"
+# Egasi 2027-01-01: MotionSites skill'lari (kino uslubidagi sayt, 3D sayt, walk-in). Namunalari © MotionSites: repoga ko'chirilmaydi, faqat shu yerdan o'rnatiladi.
+T=$(mktemp -d); SK=$HOME/.claude/skills; mkdir -p "$SK"
+if git clone -q https://github.com/Motionsites-AI/claude-skill "$T/ms" && git -C "$T/ms" checkout -q 325d8ba22464cd21de405968d17f7bf1e4ab22ac; then
+  for d in "$T"/ms/plugins/motionsites-web-builder/skills/*/; do [ -e "$SK/$(basename "$d")" ] || cp -r "$d" "$SK/"; done
+else echo "MotionSites: tekshiring"; fi
+rm -rf "$T"
