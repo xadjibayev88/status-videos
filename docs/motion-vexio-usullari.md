@@ -17,3 +17,11 @@ Sahifa: https://vexio.whop.site/ (ochiq namunalar). Pullik to'plami (oyiga €29
 | Gapiruvchi odam ustida grafika | Pauzalar kesiladi, 1-3 so'zli subtitr, bosh atrofida belgilar, oxirgi gapda kadr oq-qora | Intervyu va UGC |
 
 Umumiy ritm: 9-15 soniya, 4-6 sahna, har sahnada bitta fikr, kamera to'xtamay silliq yuradi, kesish kam. Uzunroq o'zbekcha videolarda matn kamida 1,2 s tiniq turadi.
+
+## Qayerda ishlaydi (2027-01-01)
+
+- **GoTopic, Voilà, Safar AI, Apexory** — `inbox-agent/office/kino/usullar.js`: sahnalar `yol`, `dasta`, `yigil`, `kayfiyat`, yozuv usuli `tiniq`, logo usuli `yigil`. Ofis videolarida kamida bittasi majburiy (`tekshir.py`), ketma-ket takrorlanmaydi. Yangi video so'ralganda ham shu dvigatel ishlatiladi.
+- **Apexory Reels** — `Apex_Agent_Gemini/kino_reels.py`: har chorlovda va natijalarning yarmida. Signal videosida kirish, TP va stop ro'yxati avvalgidek turadi.
+- **@h6yotiy** — `status-agent/kino/olam/osmon.js`: osmon kayfiyati va xiradan tiniqlashadigan so'zlar (6 dunyodan biri, navbat bilan).
+- **Bilarmidingiz, apex_wealths** — `shorts-agent/agent/looks.py`: `center_focus`, `lower_focus`, `focus_big`.
+- Hali qilinmagan: harfning shaklga aylanishi, rangli fon almashinuvi, gapiruvchi odam ustidagi grafika.
